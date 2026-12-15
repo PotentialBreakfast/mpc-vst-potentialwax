@@ -2,7 +2,7 @@
  "name": "PotentialWax",
  "vendor": "PotentialBreaks",
  "uid": "PbWx",
- "version": 1901,
+ "version": 1902,
  "so": "potentialwax.so",
  "params": "params.json",
  "layout": "layout.conf",
