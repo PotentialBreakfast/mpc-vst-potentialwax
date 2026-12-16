@@ -100,5 +100,11 @@
     "device": "MPC One",
     "firmware": "MPC OS 3.10.1",
     "date": "2026-11-19"
+  },
+  {
+    "version": "1.9.2",
+    "device": "MPC One",
+    "firmware": "MPC OS 3.10.1",
+    "date": "2026-12-16"
   }
 ]
